@@ -147,3 +147,6 @@ let Student =
 console.log(Student.Name)
 
 // console.log(Student[Name])
+
+
+let new = "var"
